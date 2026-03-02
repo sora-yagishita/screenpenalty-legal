@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>ScreenPenalty | 公式情報</title>
+  <style>
+    :root {
+      --bg:#0b1020;
+      --card:#121a33;
+      --text:#e9ecf5;
+      --muted:#b8c0dd;
+      --link:#9ad7ff;
+      --line:#22305d;
+    }
+    body {
+      margin:0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Hiragino Kaku Gothic ProN",
+      "Hiragino Sans", "Noto Sans JP", "Yu Gothic", "Meiryo", sans-serif;
+      background: var(--bg); color: var(--text);
+      line-height: 1.7;
+    }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 28px 16px 64px; }
+    header {
+      background: linear-gradient(180deg, rgba(255,255,255,0.06), rgba(255,255,255,0));
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 18px 16px;
+    }
+    h1 { margin: 0 0 6px; font-size: 22px; }
+    .sub { color: var(--muted); margin: 0; font-size: 14px; }
+    .grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      margin-top: 14px;
+    }
+    @media (min-width: 760px) {
+      .grid { grid-template-columns: 1fr 1fr; }
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 14px 14px;
+    }
+    h2 { margin: 0 0 8px; font-size: 16px; }
+    a { color: var(--link); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    ul { margin: 8px 0 0 18px; padding: 0; }
+    code { background: rgba(255,255,255,0.06); padding: 0 6px; border-radius: 8px; }
+    .note { color: var(--muted); font-size: 12px; margin-top: 10px; }
+    footer { margin-top: 18px; color: var(--muted); font-size: 12px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <h1>ScreenPenalty | 公式情報</h1>
+      <p class="sub">最終更新日: 2026-03-02</p>
+      <p class="sub">本ページは、アプリ「ScreenPenalty」に関する利用規約・プライバシーポリシー等の公開情報です。</p>
+    </header>
+
+    <div class="grid">
+      <section class="card">
+        <h2>リンク</h2>
+        <ul>
+          <li><a href="./terms.html">利用規約（Terms）</a></li>
+          <li><a href="./privacy-policy.html">プライバシーポリシー（Privacy Policy）</a></li>
+          <li><a href="#contact">お問い合わせ</a></li>
+        </ul>
+        <p class="note">※ <code>privacy-policy.md</code> / <code>terms.md</code> は GitHub Pages 上で自動的に <code>.html</code> に変換されます。</p>
+      </section>
+
+      <section class="card">
+        <h2>サービス概要（要約）</h2>
+        <ul>
+          <li>ユーザーが設定したロック期間中に、アプリがアクティブになる等で「失敗」と判定された場合、事前に設定された金額でステッカー購入（決済）が確定します。</li>
+          <li>ロック成功時は請求されません。</li>
+          <li>購入に伴い、配送先情報（氏名・住所等）の入力が必要です。</li>
+        </ul>
+      </section>
+
+      <section class="card" id="contact">
+        <h2>お問い合わせ</h2>
+        <ul>
+          <li>お問い合わせフォーム（Google Form）: <a href="https://forms.gle/REPLACE_ME" rel="noreferrer noopener">https://forms.gle/REPLACE_ME</a></li>
+          <li>メール（任意）: <a href="mailto:support@example.com">support@example.com</a></li>
+          <li>受付時間（例）: 平日 10:00〜18:00（JST）</li>
+        </ul>
+        <p class="note">上記のURL・メール・受付時間は、運用実態に合わせて変更してください（Stripe の本番審査で参照されることがあります）。</p>
+      </section>
+
+      <section class="card">
+        <h2>キャンセル・返金</h2>
+        <p>キャンセル・返金条件の詳細は <a href="./terms.html#refund">利用規約の「キャンセル・返金」</a> を参照してください。</p>
+      </section>
+    </div>
+
+    <footer>
+      <div>© ScreenPenalty</div>
+    </footer>
+  </div>
+</body>
+</html>
