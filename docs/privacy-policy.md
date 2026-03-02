@@ -91,6 +91,7 @@ title: プライバシーポリシー
 ## 9. お問い合わせ窓口
 
 <div class="box">
-- お問い合わせフォーム（Google Form）: https://forms.gle/REPLACE_ME  
-- メール（任意）: support@example.com  
+- お問い合わせフォーム（Google Form）: https://docs.google.com/forms/d/e/1FAIpQLScru-3EILHUcY4tFTGDVhskznUsdDLjEKFxmn8b8h0Kfc5-7A/viewform?usp=header
+- メール: eg.sora.yagishita@gmail.com
+- 電話番号（特商法表記用）: 080-4689-3039
 </div>
