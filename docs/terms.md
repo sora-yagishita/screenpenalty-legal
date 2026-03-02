@@ -128,7 +128,7 @@ title: 利用規約
 ## 13. お問い合わせ
 
 <div class="box">
-- お問い合わせフォーム（Google Form）: https://docs.google.com/forms/d/e/1FAIpQLScru-3EILHUcY4tFTGDVhskznUsdDLjEKFxmn8b8h0Kfc5-7A/viewform?usp=header
-- メール: eg.sora.yagishita@gmail.com
+- <a href="https://docs.google.com/forms/d/e/1FAIpQLScru-3EILHUcY4tFTGDVhskznUsdDLjEKFxmn8b8h0Kfc5-7A/viewform?usp=header">お問い合わせフォーム（Google Form）</a><br>
+- メール: eg.sora.yagishita@gmail.com<br>
 - 電話番号（特商法表記用）: 080-4689-3039
 </div>
